@@ -425,6 +425,13 @@ h3 {
   overflow: hidden;
 }
 
+.services-image-gallery {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: start;
+  gap: 10px;
+}
+
 .services-art img {
   display: block;
   width: 100%;
@@ -433,6 +440,15 @@ h3 {
   mix-blend-mode: multiply;
   object-fit: cover;
   object-position: center bottom;
+}
+
+.services-image-gallery img {
+  height: auto;
+  aspect-ratio: 69 / 100;
+  margin: 0;
+  mix-blend-mode: normal;
+  object-fit: contain;
+  object-position: center;
 }
 
 .services-list > p {
@@ -456,9 +472,7 @@ h3 {
 }
 
 .experts-section {
-  display: grid;
-  grid-template-columns: 1fr 1.5fr;
-  gap: 7vw;
+  display: block;
   margin-top: 85px;
   padding-top: 30px;
   border-top: 1px solid var(--line);
@@ -473,7 +487,8 @@ h3 {
 
 .discipline-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin-top: 35px;
 }
 
 .discipline-card {
@@ -956,7 +971,11 @@ h3 {
     padding: 18px;
   }
 
-  .services-art img {
+  .services-image-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .services-art:not(.services-image-gallery) img {
     height: auto;
     object-fit: contain;
   }
@@ -971,6 +990,7 @@ h3 {
 
   .discipline-grid {
     display: block;
+    margin-top: 0;
   }
 
   .discipline-card {

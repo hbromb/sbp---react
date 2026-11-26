@@ -16,10 +16,38 @@ export const siteImages = {
     researchPark: { src: '/images/portfolio-crp.jpg', width: 1400, height: 990 },
     energy: { src: '/images/energy-management.jpg', width: 305, height: 227 },
   },
-  services: {
-    src: '/images/services-commercial-building.jpg',
-    alt: 'Contemporary commercial office buildings viewed from below',
-    width: 940,
-    height: 627,
-  },
+  services: [
+    {
+      src: '/images/services-mep-systems-1.jpeg',
+      alt: 'Air handling equipment and ventilation ductwork',
+    },
+    {
+      src: '/images/services-mep-systems-2.jpeg',
+      alt: 'Electrical control cabinets and overhead cable trays',
+    },
+    {
+      src: '/images/services-renewable-energy.png',
+      alt: 'Solar panels on a commercial building roof',
+    },
+    {
+      src: '/images/services-ev-charging.jpg',
+      alt: 'Electric vehicle charging station beside an office',
+    },
+    {
+      src: '/images/services-energy-efficiency.jpg',
+      alt: 'Building energy performance visualisation',
+    },
+    {
+      src: '/images/services-plantroom.jpg',
+      alt: 'Mechanical plantroom pipework and equipment',
+    },
+    {
+      src: '/images/services-lighting-design.jpg',
+      alt: 'Contemporary office interior with integrated lighting',
+    },
+    {
+      src: '/images/services-rooftop-hvac.jpg',
+      alt: 'Rooftop heating and cooling equipment',
+    },
+  ],
 };

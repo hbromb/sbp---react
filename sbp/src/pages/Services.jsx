@@ -14,6 +14,10 @@ const services = [
 
 const disciplines = [
   {
+    title: 'Sustainability',
+    description: 'Practical solutions and efficiency by engineering for a net-zero future.',
+  },
+  {
     title: 'Mechanical',
     description: 'Comfortable, efficient systems designed around how buildings are used.',
   },
@@ -33,15 +37,16 @@ function Services() {
       <p className="eyebrow">Services we provide</p>
       <h1>Building services, thoughtfully delivered.</h1>
       <div className="services-overview">
-        <div className="services-art">
-          <img
-            src={siteImages.services.src}
-            alt={siteImages.services.alt}
-            width={siteImages.services.width}
-            height={siteImages.services.height}
-            loading="lazy"
-            decoding="async"
-          />
+        <div className="services-art services-image-gallery">
+          {siteImages.services.map((image) => (
+            <img
+              key={image.src}
+              src={image.src}
+              alt={image.alt}
+              loading="lazy"
+              decoding="async"
+            />
+          ))}
         </div>
         <div className="services-list">
           <p>
